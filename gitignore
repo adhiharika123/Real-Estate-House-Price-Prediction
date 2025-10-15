@@ -1,0 +1,13 @@
+# Python caches
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Data files (optional)
+*.csv
+*.pickle
+
+# VS Code settings (optional)
+.vscode/
